@@ -1,0 +1,29 @@
+.card{
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: rgba(255,255,255,0.03);
+  overflow: hidden;
+  transition: transform .12s ease, background .12s ease;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+}
+.card:hover{
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.05);
+}
+.coverWrap{ aspect-ratio: 1/1; width:100%; }
+.cover{
+  width:100%;
+  height:100%;
+  background-size: cover;
+  background-position: center;
+}
+.meta{ padding: 14px; }
+.title{
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.sub{
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
