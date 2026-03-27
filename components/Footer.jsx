@@ -16,7 +16,6 @@ export default function Footer() {
           <div>
             <div className={styles.title}>Contact</div>
             <p className={styles.text}>
-              NetSol Services — Web Design & Development<br />
               Email: ryjacksteve@gmail.com<br />
               WhatsApp: +234 8164719548
             </p>
@@ -24,7 +23,7 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <span>© {new Date().getFullYear()} NetSol Services</span>
+          <span>© {new Date().getFullYear()} artistsphere</span>
           <span className={styles.muted}>Prototype Demo</span>
         </div>
       </div>
